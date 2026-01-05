@@ -1,0 +1,483 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+.menu{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    padding: 0 50px;
+    background: #f5f5f5;
+    gap: 15%;
+}
+
+.menu img{
+    width: 90px;
+    height: 70px;
+}
+
+
+.menubarre ul{
+    display: flex;
+    justify-content:center ;
+    align-items:center ;
+    gap:40px;
+    list-style: none;
+}
+
+.menubarre{
+    width:45% ;
+}
+
+.menubarre a{
+    text-decoration: none;
+    
+    font-weight: 500;
+}
+
+.menubarre a:hover{
+    color:rgba(11, 21, 220, 0.22);
+}
+
+
+
+.active{
+    color:#e67e22;
+    border-bottom:2px solid #e67e22 ;
+    padding-bottom:8px;
+
+}
+
+a{
+    color:rgba(0, 0, 0, 0.72) ;
+}
+
+ .traiteur{
+     background: #e67e22;
+     color: white;
+     padding: 8px 15px;
+     border-radius:10px;
+ }
+
+
+.section1{
+    position: relative;
+    background:url("banner1.jpg") ;
+    background-size: cover;      /* couvre 100% de la zone */
+    background-position: center; /* centre l’image */
+    background-repeat: no-repeat;
+    min-height: 70vh;   /* ou 100vh */
+    
+    
+}
+
+.section1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 60px;
+}
+
+
+
+.inscription a{
+    text-decoration: none;
+   
+    margin-left: 15px;
+    color: #333;
+}
+
+.inscription .btn{
+    padding: 8px 15px;
+    background: #e67e22;
+    color: white;
+    border-radius: 5px;
+}
+
+
+
+
+.description{
+    width: 40%;
+    z-index:2 ;
+}
+
+.description .title{
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #FFB300;
+    font-weight:bold ;
+}
+
+.description span{
+    color:#FFF3E0;
+    font-weight:bold ;
+}
+
+.white{
+    color:white;
+    font-weight:bold ;
+}
+
+.inscription{
+    display:flex;
+    justify-content:center ;
+    align-items: center;
+}
+
+
+
+
+
+
+
+@media (max-width: 900px){
+    .section1{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .description,
+    .image{
+        width: 100%;
+    }
+}
+
+
+.transparent{
+    position:absolute ;
+    width:100% ;
+    height:100% ;
+    top:0px ;
+    left: 0px;
+    inset: 0;
+   background:
+        linear-gradient(
+            to right,
+            rgba(77, 36, 12, 0.738),
+            rgba(30, 5, 5, 0.906)
+        );
+    backdrop-filter: blur(-5px);
+    z-index:1 ;
+    
+    
+}
+
+
+
+
+
+.inter-sec{
+    width:100%;
+    min-height:700px;
+    display:flex ;
+    justify-content:center;
+    align-items: center;
+    background-image:url(ptb.svg) ;
+    background-color: #ffb30019;
+    padding:5% ;
+    padding-top:3% ;
+   
+}
+.inter-sec h3{
+    font-size:18px ;
+    margin-bottom:10px ;
+}
+
+
+.inter-sec .conteneur{
+    display:grid ;
+    grid-template-rows:350px 1fr ;
+    gap:1%;
+    width:100% ;
+    min-height:700px;
+    
+}
+
+.inter-sec .btn-langue{
+    width:80px ;
+    height:23px ;
+    margin-right:2px ;
+    border: 0px;
+    border-radius:5px ;
+}
+
+.elements-contact{
+    display: flex;
+    gap:10px;
+    flex-direction: column;
+}
+
+
+
+
+
+.inter-sec .conteneur .image-detail {
+    position: relative;
+    overflow: hidden;
+    background:url("salade.jpeg") ;
+    background-size: cover;      /* couvre 100% de la zone */
+    background-position: center; /* centre l’image */
+    background-repeat: no-repeat;
+    border-radius:10px ;
+    padding-left:2% ;
+ 
+}
+
+.transparent{
+    position:absolute ;
+    width:100% ;
+    height:100% ;
+    top:0px ;
+    left: 0px;
+    inset: 0;
+    background:
+        linear-gradient(
+            to right,
+            rgba(77, 36, 12, 0.219),
+            rgba(30, 5, 5, 0.404)
+        );
+    backdrop-filter: blur(-5px);
+    z-index:1 ;
+    
+    
+}
+.note{
+    position:relative ;
+    z-index:2 ;
+    top:89%;
+    color: #FFB300;
+    display:flex ;
+    gap:15px ;
+
+
+}
+
+.note span{
+    color: #f5f5f5;
+}
+
+.left-detail{
+    display: flex;
+    flex-direction:column ;
+    gap:5%;
+
+}
+
+.dt{
+    background-color: #f5f5f5;
+    height:100px ;
+    border-radius:10px ;
+    padding:2% ;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.08),
+        0 2px 4px rgba(0, 0, 0, 0.04); 
+}
+
+.services{
+    height:150px ;
+    display: flex;
+    flex-direction:column;
+    gap:5px ;
+
+}
+
+ .service1 p ,.service2 p{
+    padding-bottom:10px ;
+   
+}
+
+.ritgh-detail{
+    display:flex ;
+    flex-direction: column;
+    gap:5% ;
+}
+
+.service{
+    display:flex;
+    gap:20% ;
+}
+
+
+
+.inter-sec .conteneur .details {
+    
+    display:grid ;
+    grid-template-columns:1fr 350px ;
+    gap:2% ;
+    padding-top:2% ;
+   
+
+}
+
+.icontact{
+    color: #33333363;
+    margin-right:4px ;
+}
+.fa-check{
+    color:green ;
+}
+
+.rdetail{
+   background-color: #f5f5f5;
+   height:100px ;
+   padding:4% ;
+   border-radius:5px ;
+   box-shadow:0 4px 12px rgba(0, 0, 0, 0.08),
+        0 2px 4px rgba(0, 0, 0, 0.04); 
+}
+
+
+.boutton-contact{
+    width:95% ;
+    height:70% ;
+    background-color: #1a5adc;
+    color:white ;
+    border-radius:5px ;
+     
+}
+
+
+
+.btn-contact{
+    display:flex ;
+    justify-content:center ;
+    align-items:center ;
+}
+
+.contact{
+    height:175px ;
+}
+
+
+
+
+
+.titre-section{
+    color:black ;
+    font-weight:bold ;
+    font-size:20px ;
+
+}
+
+
+.commande{
+    display: flex;
+    flex-direction:column ;
+    justify-content:center ;
+    align-items:center;
+    gap:10px;
+    height:300px ;
+    background:
+        linear-gradient(
+            to right,
+            rgba(180, 30, 30, 0.7),
+            rgba(30, 5, 5, 0.8)
+        ),
+        url("baniere.jpg");
+    background-size: cover;      /* couvre 100% de la zone */
+    background-position: center; /* centre l’image */
+    background-repeat: no-repeat;
+
+   
+}
+
+.btn-commande{
+
+    border-radius:15px ;
+    color: #E65100;
+    font-weight:bold ;
+    background-color:white ;
+    height:15% ;
+    width:12% ;
+
+}
+
+.titre-commande{
+    color:white ;
+    font-weight:bold ;
+}
+
+.para-commande{
+    color: #FFB300;
+}
+
+.pied-page{
+    display:flex ;
+    flex-direction:column ;
+   
+    background-color:#0b1220;
+    gap:30px;
+    
+}
+
+.propos{
+    display:flex ;
+    flex-direction:column ;
+    gap:2px ;
+}
+
+.pied-page-top{
+   padding-top:3% ;
+   display:flex ;
+   justify-content:center;
+   gap:15% ;
+
+
+
+}
+.pied-page-bottom{
+    display:flex ;
+    justify-content:center;
+    align-items:center ;
+    padding-top:2% ;
+    padding-bottom:5% ;
+    border-top:0.5px solid rgba(255, 255, 255, 0.1) ;
+    margin:5% ;
+    margin-top:0 ;
+    margin-bottom:0;
+}
+
+.pied-page-bottom span{
+    text-align:center ;
+    border-radius:100% ;
+    border:2px solid black ;
+    padding:2px;
+  
+    
+
+}
+
+.propos p{
+    color:white ;
+    font-weight:bold ;
+    padding-bottom:8% ;
+    
+  
+}
+
+.propos span{
+      color:rgba(255, 255, 255, 0.545) ;
+      padding-bottom:3% ;
+}
+
+.pied-page-bottom{
+    color:rgba(255, 255, 255, 0.332) ;
+}
+
+.fa-facebook , .fa-instagram{
+    color:rgba(255, 255, 255, 0.427) ;
+}
+
+
+

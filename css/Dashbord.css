@@ -1,0 +1,208 @@
+*{
+    padding:0 ;
+    margin: 0;
+    box-sizing:border-box ;
+
+}
+
+.dashbord{
+    display:grid;
+    grid-template-columns:200px 1fr ;
+    height:825px;
+    width:100% ;
+
+}
+
+.left-dashbord{
+    background-color:#D67705 ;
+    display: flex;
+    flex-direction:column ;
+    justify-content:space-between ;
+   
+}
+
+.left-dashbord .boutton p{
+    border-top:1px solid rgba(255, 255, 255, 0.249);
+    padding:20px ;
+    margin: 0;
+}
+
+.left-dashbord .boutton  a{
+   text-decoration:none ;
+   color:white ;
+}
+
+.left-dashbord .boutton  a i{
+   margin-right:4px ;
+   color:#efc60d;
+}
+
+
+
+.logo img{
+    width: 100px;
+    height: 70px;
+    margin-bottom:15% ;
+}
+
+
+.logo ul{
+
+    display: flex;
+    flex-direction: column;
+    gap:15px ;
+    list-style-type:none ;
+    color: #FFF3E0;
+    padding:5px ;
+ 
+}
+
+.logo ul li a{
+   text-decoration:none ;
+    color: #FFF3E0;
+}
+
+.logo ul li {
+   
+   height:30px ;
+   padding:5px ;
+}
+
+.logo ul .active{
+    border-radius:5px ;
+    background-color: #5c340279;
+}
+
+.logo ul li a i{
+  margin-right:5px;
+}
+
+.rigth-dashbord{
+    display:grid ;
+    grid-template-rows:100px 100px 1fr ;
+    padding:5%;
+    padding-top:2% ;
+    gap:2% ;
+  
+  
+}
+
+ .milieu{
+
+    padding:2% ;
+    width:100%;
+}
+
+.milieu{
+ box-shadow:0 4px 12px rgba(0, 0, 0, 0.08),
+        0 2px 4px rgba(0, 0, 0, 0.04); 
+  
+}
+
+.milieu select{
+    width:92% ;
+    height:78% ;
+}
+
+.milieu button{
+      height:78% ;
+      width:7% ;
+}
+
+
+
+.rigth-dashbord .top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}
+
+.rigth-dashbord .top .top-right{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-around;
+   
+
+
+}
+
+
+
+.bottom  table thead{
+    background-color: rgba(128, 128, 128, 0.073);
+    border: 0px;
+
+}
+
+table{
+    border-collapse: collapse;
+    border:1px solid #ccc;
+    border-top:0px ;
+    width:100% ;
+}
+ table  tr td {
+     border-collapse: collapse;
+     border-bottom: 1px solid #ccc;
+     height:60px ;
+     padding:10px ;
+     
+
+     
+}
+
+td img{
+    object-fit:cover ;
+    width:30px ;
+    height:30px ;
+    border-radius:100% ;
+    border: 1px solid black;
+    vertical-align: middle;
+    
+
+}
+
+.span-td{
+   vertical-align: middle;  
+}
+
+.modifier{
+    color: blue;
+}
+
+.supprimer{
+    color:red ;
+}
+
+.attente{
+    background-color:yellow ;
+    border-radius:10px ;
+    padding: 2px;
+    width:100px ;
+    text-align: center;
+}
+.top-right{
+    height:60px ;
+    width:20% ;
+  
+
+}
+
+.btn-ajout{
+      height:40px;
+      
+
+}
+
+.btn{
+    background-color:#D67705;
+    border-radius:8px ;
+    border:0px ;
+}
+
+
+
+
+
+
+

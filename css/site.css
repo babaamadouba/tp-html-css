@@ -1,0 +1,662 @@
+/* ================== RESET ================== */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+/* ================== MENU ================== */
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    padding: 0 50px;
+    background: #f5f5f5;
+    gap: 15%;
+    flex-wrap: wrap;
+}
+
+.menu img{
+    width: 90px;
+    height: 70px;
+}
+
+.menubarre{
+    width:50%;
+}
+
+.menubarre ul{
+    display: flex;
+    justify-content:center ;
+    align-items:center ;
+    gap:40px;
+    list-style: none;
+}
+
+.menubarre a{
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menubarre a:hover{
+    color:rgba(11, 21, 220, 0.22);
+}
+
+.active{
+    color:#e67e22;
+    border-bottom:2px solid #e67e22 ;
+    padding-bottom:8px;
+}
+
+a{
+    color:rgba(0, 0, 0, 0.72) ;
+}
+
+.inscription{
+    display:flex;
+    justify-content:center ;
+    align-items: center;
+    gap:10px;
+}
+
+.inscription a{
+    text-decoration: none;
+    color: #333;
+}
+
+.inscription .btn{
+    padding: 8px 15px;
+    background: #e67e22;
+    color: white;
+    border-radius: 5px;
+}
+
+/* ================== SECTION 1 ================== */
+.section1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 60px;
+    position: relative;
+    background:url("banner1.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height:500px ;
+}
+
+.transparent{
+    position:absolute ;
+    width:100% ;
+    height:100% ;
+    top:0;
+    left:0;
+    background: linear-gradient(
+        to right,
+        rgba(77, 36, 12, 0.738),
+        rgba(30, 5, 5, 0.906)
+    );
+    z-index:1 ;
+}
+
+.description{
+    width: 40%;
+    z-index:2 ;
+}
+
+.description .title{
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #FFB300;
+}
+
+.description span{
+    color:#FFF3E0;
+    font-weight:bold ;
+}
+
+.white{
+    color:white;
+    font-weight:bold ;
+}
+
+.image{
+    z-index:2 ;
+}
+
+.image img{
+    width:400px;
+    height:250px ;
+    object-fit: cover;
+    border-radius: 10px;
+    transition:0.5s;
+}
+
+.image img:hover{
+    transform:translateY(-10px) ;
+    width:500px ;
+    height:350px ;
+}
+
+.badge-cours-top{
+    z-index: 2;
+    position: relative;
+    top:-240px ;
+    left:170px ;
+    background-color:rgba(255, 255, 255, 0.51) ;
+    border-radius:10px ;
+    width:200px ;
+  
+    color: #e65100d1;
+    font-weight:bold ;
+}
+
+/* ================== INTER-SEC ================== */
+.inter-sec{
+    width:100%;
+    height:150px;
+    display:flex ;
+    justify-content:center;
+    align-items: center;
+    background-color:#FFF3E0 ;
+    padding: 10px 10%;
+}
+
+.realisation{
+    background-color: white;
+    height:60%;
+    width:20% ;
+    padding:10px ;
+    border-radius:12px ;
+    margin-left:2% ;
+    display:flex ;
+    flex-direction: column;
+    gap:10%;
+    justify-content:center;
+    align-items:center ;
+}
+
+.realisation p{
+    text-align: center;
+    color:#cb6309 ;
+    font-weight:bold ;
+    font-size:20px ;
+}
+.realisation span{
+    text-align: center;
+    font-size:10px ;
+}
+
+/* ================== SERVICES ================== */
+.services{
+    padding:5% ;
+    display: flex;
+    flex-direction:column ;
+    justify-content:center;
+    align-items:center ;
+}
+
+.cadres{
+    margin-top:2%;
+    display:flex ;
+    gap:2%;
+    justify-content:center;
+    align-items:center ;
+}
+
+.cadre{
+    display:flex ;
+    flex-direction:column ;
+    background-color:#ffb3003a ;
+    border-radius:15px ;
+    padding:2% ;
+    width:365px;
+    height:150px ;
+    text-align:center;
+}
+
+#cadre-milieu{
+    background-color:#ffb3001c ; 
+}
+
+.cadre p{
+    color:#E65100;
+    font-weight: bold;
+}
+
+.cadre span{
+    margin:10px 0;
+    color:#e65100a9;
+    font-size:14px;
+}
+
+.cadre a{
+    font-size:14px;
+    text-decoration:none;
+    color:#FFB300;
+}
+
+.cadre a i{
+    margin:10px 0;
+}
+
+/* ================== LOCALISATION ================== */
+.localisation{
+    display: flex;
+    justify-content:center ;
+    align-items:center ;
+    flex-direction:column ;
+    width:100% ;
+    margin-bottom:3% ;
+    background-color:#FFF3E0 ;
+    padding:3%;
+}
+
+iframe{
+    margin-top:1% ;
+    width:45%;
+    height:250px ;
+    border-radius:10px ;
+}
+
+/* ================== CLIENTS ================== */
+.clients{
+    display: flex;
+    flex-direction:column ;
+    justify-content:center ;
+    align-items:center ;
+}
+
+.nom{
+    display:flex ;
+}
+
+#nom{
+    border-radius:100% ;
+    border:2px solid #FFB300 ;
+    width:40px ;
+    height:40px ;
+    text-align:center ;
+    display:flex ;
+    justify-content:center ;
+    align-items:center ;
+    margin-bottom:20px;
+    margin-left:13px;
+}
+
+.left{
+    margin-right:7% ;
+}
+
+.cadre-client{
+    border-radius:10px ;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.08),
+        0 2px 4px rgba(0, 0, 0, 0.04); 
+    
+    width:20% ;
+    height:140px;
+    padding:2% ;
+    transition:0.5s ;
+    font-size:10px;
+}
+
+.cadre-client p{
+   font-weight:bolder ;
+}
+
+.cadre-client:hover{
+    transform:translateY(-10px) ;
+}
+
+.fa-star{
+    color: gold;
+}
+
+.etoiles{
+    margin-top:3%;
+}
+
+.trois{
+    color:grey;
+}
+
+.MD{background-color:#E65100;}
+.AB{background-color:#FFB300;}
+.OS{background-color:green;}
+.FD{background-color: rgba(128, 128, 128, 0.203);}
+
+/* ================== COMMANDE ================== */
+.commande{
+    display: flex;
+    flex-direction:column ;
+    justify-content:center ;
+    align-items:center;
+    gap:10px;
+    height:300px ;
+    background:
+        linear-gradient(
+            to right,
+            rgba(180, 30, 30, 0.7),
+            rgba(30, 5, 5, 0.8)
+        ),
+        url("baniere.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top:5%;
+}
+
+.btn-commande{
+    border-radius:15px ;
+    color: #E65100;
+    font-weight:bold ;
+    background-color:white ;
+    height:50px ;
+    width:155px ;
+}
+
+.titre-commande{color:white ; font-weight:bold;}
+.para-commande{color: #FFB300;}
+
+
+.pied-page{
+    display:flex ;
+    flex-direction:column ;
+    background-color:#0b1220;
+    gap:30px;
+}
+
+.propos{
+    display:flex ;
+    flex-direction:column ;
+    gap:2px ;
+}
+
+.pied-page-top{
+   padding-top:3% ;
+   display:flex ;
+   justify-content:center;
+   gap:15% ;
+}
+
+.pied-page-bottom{
+    display:flex ;
+    justify-content:center;
+    align-items:center ;
+    padding-top:2% ;
+    padding-bottom:5% ;
+    border-top:0.5px solid rgba(255, 255, 255, 0.1) ;
+    margin:0 5%;
+    color:rgba(255, 255, 255, 0.332) ;
+}
+
+.propos p{
+    color:white ;
+    font-weight:bold ;
+    padding-bottom:8% ;
+}
+
+.propos span{
+    color:rgba(255, 255, 255, 0.545) ;
+    padding-bottom:3% ;
+}
+
+.fa-facebook , .fa-instagram{color:rgba(255, 255, 255, 0.427);}
+.ibare{
+
+    display:none ;
+}
+
+
+@media (max-width:1200px){
+    .section1{
+        flex-direction: column; text-align:center; 
+        padding:60px 20px;
+        gap:10px;
+    }
+    .description, .image{
+        width:100%;
+    }
+    .image img{
+        width:300px;
+        height:150px;
+    }
+  
+    .cadres{
+        flex-direction:column; 
+        align-items:center; 
+        gap:15px;
+    }
+    .clients .cadres{
+        flex-direction:column; 
+        gap:10px;
+    }
+    .cadre-client{
+        width:80%; 
+        height:auto;
+    }
+    iframe{
+        width:90%;
+    
+    }
+    .btn-commande{
+        width:155px; 
+        height:50px;
+    }
+    .badge-cours-top{
+        width:150px;
+         top:55px; 
+         left:120px;
+        }
+    .menubarre, .inscription{
+        font-size:12px;
+         text-align:center;
+        }
+    .menubarre ul{
+        flex-direction:column; 
+        gap:15px;
+    }
+    .menu{
+        flex-direction:column; 
+        gap:15px;
+         height:auto;
+          padding:15px;
+        }
+
+}
+
+@media (max-width:768px){
+    .menu img{
+        width:70px;
+        height:55px;
+    }
+    .menubarre a{
+        font-size:14px;
+    }
+    .inscription a{
+        font-size:14px; 
+        padding:6px 12px;
+    }
+    .realisation p{
+        font-size:18px;
+    }
+    .realisation span{
+        font-size:12px;
+    }
+  
+}
+
+@media (max-width:1200px){
+    .menu img{
+        width:60px; 
+        height:45px;
+    }
+    .menubarre a{
+        font-size:12px;
+    }
+    .inscription a{
+         font-size:12px;
+         padding:5px 10px;
+        }
+    .realisation p{
+        font-size:16px;
+    }
+    .realisation span{
+        font-size:10px;
+    }
+    .titre-commande{
+        font-size:18px;
+    }
+    .para-commande{
+        font-size:10px;
+    }
+   .pied-page-top{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+   }
+
+   .propos{
+     width:100%;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+   }
+
+
+
+   .inter-sec{
+    flex-direction: column;
+   }
+   .realisation{
+      width:90% ;
+   }
+   .inter-sec{
+    height:500px ;
+    gap:10px ;
+   }
+
+   .menubarre, .inscription{
+    display: none;
+   }
+
+   .menu{
+     flex-direction:row;
+   }
+
+   .ibare{
+
+    display:block ;
+}
+
+section{
+    padding:10px;
+}
+
+.services{
+    padding:10px ;
+    padding-top: 20px;
+}
+
+.cadre{
+    display:flex ;
+    flex-direction:column ;
+    background-color:#ffb3003a ;
+    border-radius:15px ;
+    padding:2% ;
+    width:90%;
+    height:150px ;
+    text-align:center;
+}
+
+ .section1{
+        flex-direction: column; text-align:center; 
+        padding:60px 20px;
+    
+    }
+    .description, .image{
+        width:100%;
+    }
+    .image img{
+        width:220px;
+        height:150px;
+    }
+
+  .badge-cours-top{
+    z-index: 2;
+    position: relative;
+    top:-140px ;
+    left:90px ;
+    background-color:rgba(255, 255, 255, 0.51) ;
+    border-radius:10px ;
+    width:130px ;
+    height:20px;
+    font-size:10px ;
+    color: #e65100d1;
+    font-weight:bold ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.para-commande{
+    text-align: center;
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap:5px ;
+    margin-bottom:10px ;
+}
+
+.para span {
+   text-align: center;
+   font-size:15px ;
+}
+
+.titre-section{
+    font-size:15px ;
+    text-align: center;
+    margin-bottom:10px ;
+}
+
+.clients,.section1,.inter-sec,.services,.localisation{
+
+    padding-top:30px;
+    padding-bottom:30px ;
+}
+
+.pied-page-bottom p{
+    text-align: center;
+}
+
+.btn-commande{
+    height:40px ;
+    width:60% ;
+}
+
+.commande{
+    padding-top:0;
+}
+
+
+
+
+}
+
+
+
+

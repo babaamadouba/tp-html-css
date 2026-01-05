@@ -1,0 +1,470 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+.menu{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    padding: 0 20px;
+    background: #f5f5f5;
+    gap: 15%;
+}
+
+.menu img{
+    width: 90px;
+    height: 70px;
+}
+
+
+.menubarre ul{
+    display: flex;
+    justify-content:center ;
+    align-items:center ;
+    gap:40px;
+    list-style: none;
+   
+}
+
+.menubarre{
+    width:45% ;
+}
+
+.menubarre a{
+    text-decoration: none;
+    
+    font-weight: 500;
+}
+
+.menubarre a:hover{
+    color:rgba(11, 21, 220, 0.22);
+}
+
+
+
+
+
+.active{
+    color:#e67e22;
+    border-bottom:2px solid #e67e22 ;
+    padding-bottom:8px;
+
+}
+
+a{
+    color:rgba(0, 0, 0, 0.72) ;
+}
+
+
+.menubarre , .inscription{
+
+    display: none;
+}
+
+.inter-sec{
+
+    min-height:1200px;
+    display:flex ;
+    flex-direction:column ;
+    background-color:#FFF3E0 ;
+    gap:10% ;
+    padding-top:10% ;
+   
+}
+
+
+.pied-page{
+    display:flex ;
+    flex-direction:column ;
+    color: aliceblue;
+    background-color:#0b1220;
+    gap:30px;
+    padding-left:20px ;
+    
+}
+
+.propos{
+    display:flex ;
+    flex-direction:column ;
+    gap:2px ;
+}
+
+.pied-page-top{
+   padding-top:3% ;
+   display:flex ;
+   flex-direction: column;
+   justify-content:center;
+   gap:10px ;
+
+
+
+
+}
+.pied-page-bottom{
+    display:flex ;
+    justify-content:center;
+    align-items:center ;
+    padding-top:2% ;
+    padding-bottom:5% ;
+    border-top:0.5px solid rgba(255, 255, 255, 0.1) ;
+    margin:5% ;
+    margin-top:0 ;
+    margin-bottom:0;
+}
+
+
+.pied-page-bottom span{
+    text-align:center ;
+    border-radius:100% ;
+    border:2px solid black ;
+    padding:2px;
+  
+    
+
+}
+
+.propos p{
+    color:white ;
+    font-weight:bold ;
+    padding-bottom:5% ;
+    
+  
+}
+
+.propos span{
+      color:rgba(255, 255, 255, 0.545) ;
+      padding-bottom:3% ;
+}
+
+.pied-page-bottom{
+    color:rgba(255, 255, 255, 0.332) ;
+}
+
+.input-cadre{
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.nom{
+  display: flex;
+  flex-direction: column;
+  gap:8%;
+
+ 
+  height:150px;
+}
+
+.input-cadre input{
+    height:45px ;
+    width:100%;
+    border-radius:10px ;
+    border:1px solid rgba(0, 0, 0, 0.301);
+
+}
+
+form{
+    background-color:white ;
+    padding:10% ;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    border-radius:10px ;
+    width:90% ;
+}
+
+.formulaires{
+    display: flex;
+    flex-direction:column ;
+    gap:20px ;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding-bottom:15% ;
+}
+
+.formulaires h1{
+   color: maroon;
+}
+.formulaires p{
+   text-align:center ;
+   margin-bottom:5% ;
+}
+
+
+
+.input-cadre textarea{
+    height:90px ;
+    border-radius:10px ;
+    border:1px solid rgba(0, 0, 0, 0.301);
+
+}
+
+.send{
+    height:50px ;
+    border-radius:10px ;
+    border: 0px;
+    background-color: #e67e22;
+    color:white ;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    padding: 6%;
+    justify-content: center;
+    align-items: center;
+    gap:30px ;
+    background-color:white ;
+    width:100%;
+    height:100% ;
+}
+
+.contact .boite{
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+    gap:20px ;
+    padding:2% ;
+    background-color: #FFF3E0;
+    width:100% ;
+    height:150px ;
+    border-radius:10px ;
+}
+
+.boite span{
+    background-color: #e67e22;
+    border-radius:50%;
+    color: #f5f5f5;
+     padding:10px ;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+}
+
+.boite h2{
+    color:rgba(128, 0, 0, 0.705);
+    font-size:19px ;
+}
+
+.boite p{
+    color: #0b12208c;
+}
+
+
+.boite{
+
+    box-shadow:2px 2Px 3px rgba(0, 0, 0, 0.24) ;
+}
+
+
+@media(min-width:1200px){
+
+      .ibare{
+
+        display:none;
+      }
+
+
+.menubarre , .inscription{
+
+    display: block;
+}
+
+
+.inscription a{
+    text-decoration: none;
+   
+    margin-left: 15px;
+    color: #333;
+}
+
+.inscription .btn {
+    padding: 8px 15px;
+    background: #e67e22;
+    color: white;
+    border-radius: 10px;
+}
+.menu{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    padding: 0 20px;
+    background: #f5f5f5;
+    gap: 10%;
+    
+}
+header{
+
+    border:1px solid rgba(0, 0, 0, 0.096) ;
+
+}
+
+
+form{
+    width:60% ;
+    padding:2% ;
+    box-shadow:2px 2px 2px rgba(0, 0, 0, 0.075) ;
+}
+
+
+.input-cadre {
+    display: flex;
+    flex-direction: column;
+   
+  
+}
+
+
+
+.contact{
+    flex-direction: row;
+    height:20px;
+
+}
+
+.pied-page{
+    display:flex ;
+    flex-direction:column ;
+   
+    background-color:#0b1220;
+    gap:30px;
+    
+}
+
+.propos{
+    display:flex ;
+    flex-direction:column ;
+    gap:2px ;
+}
+
+.pied-page-top{
+   padding-top:3% ;
+   display:flex ;
+   flex-direction:row ;
+   justify-content:center;
+   gap:15% ;
+
+
+
+}
+.pied-page-bottom{
+    display:flex ;
+    justify-content:center;
+    align-items:center ;
+    padding-top:2% ;
+    padding-bottom:5% ;
+    border-top:0.5px solid rgba(255, 255, 255, 0.1) ;
+    margin:5% ;
+    margin-top:0 ;
+    margin-bottom:0;
+}
+
+.pied-page-bottom span{
+    text-align:center ;
+    border-radius:100% ;
+    border:2px solid black ;
+    padding:2px;
+  
+    
+
+}
+
+.propos p{
+    color:white ;
+    font-weight:bold ;
+    padding-bottom:8% ;
+    
+  
+}
+
+.propos span{
+      color:rgba(255, 255, 255, 0.545) ;
+      padding-bottom:3% ;
+}
+
+.pied-page-bottom{
+    color:rgba(255, 255, 255, 0.332) ;
+}
+
+.fa-facebook , .fa-instagram{
+    color:rgba(255, 255, 255, 0.427) ;
+}
+
+.traiteur{
+    
+     background: #e67e22;
+     color: white;
+     padding: 8px 15px;
+     border-radius:10px;
+ 
+}
+
+.traiteur a{
+    
+     color: white;
+     
+ 
+}
+
+.boite span{
+    background-color: #e67e22;
+    border-radius: 100%;
+    color: #f5f5f5;
+    width:50px ;
+    height:60px ;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    padding:3% ;
+}
+
+.nom{
+    display: flex;
+    flex-direction:row ;
+    justify-content:space-between;
+    gap:2% ;
+    box-shadow: 0px ;
+    height:80px ;
+
+
+}
+
+.nom .input-cadre{
+    width:100% ;
+}
+
+.inter-sec{
+
+    min-height:1200px;
+    display:flex ;
+    flex-direction:column ;
+    background-color:#FFF3E0 ;
+    gap:10% ;
+    padding-top:4% ;
+   
+}
+
+.boite h2{
+   font-size:16px ;
+}
+
+
+}
+.nom .input-cadre{
+    width:100% ;
+    box-shadow:0px ;
+}
+
